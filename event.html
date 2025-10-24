@@ -1,0 +1,251 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City events</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/css-bootstrap/bootstrap.css">
+    <style>
+        article {
+        float: right;
+        padding: 20px;
+        width: 70%;
+        background-color: #f1f1f1;
+        }
+
+        section::after {
+        content: "";
+        display: table;
+        clear: both;
+        }
+
+        nav {
+            position: fixed;
+            top: 20px;
+            left: 0;
+            width: 15%;
+            height: 100vh; 
+            background-color: #171717;
+            padding: 1em;
+            z-index: 1000;
+            overflow-y: auto; 
+        }
+
+    </style>
+</head>
+<body>
+    <div class="navbar custom-navbar navbar navbar-expand-lg navbar-light fixed-top  mx-auto" style="background-color: #171717;">
+        <img src="assets/img/WhatsApp Image 2025-09-16 at 11.15.21 AM (Copy).jpeg" width="75em" class="" style="margin-left: 2em; margin-top: 0;">
+        <a class="btn text-center ms-4 mt-1" style="background-color: #1F1D1E; color: #B9AAFB;" href="#">City events</a>
+        <button class="navbar-toggler me-5 mx-auto" data-bs-toggle="collapse" data-bs-target="#x" style="background-color: #B9AAFB;">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class=" navbar-nav collapse navbar-collapse ms-lg-5" id="x">
+            <li class="nav-item ms-4"><a href="index.html" class="btn text-center  " style="background-color: #1F1D1E ;color: #B9AAFB; width: 12em;">الصفحة الرئيسية</a></li>
+            <li class="nav-item ms-4"><a href="events.html" class="btn text-center" style="background-color: #1F1D1E ;color: #B9AAFB; width: 8em;">الفعاليات</a></li>
+            <li class="nav-item ms-4"><a href="event.html" class="btn text-center " style="background-color: #1F1D1E ;color: #B9AAFB; width: 12em;">تفاصيل الفعالية</a></li>
+            <li class="nav-item ms-4"><a href="about.html" class="btn text-center " style="background-color: #1F1D1E ;color: #B9AAFB; width: 8em;">الدليل</a></li>
+            <li class="nav-item ms-4"><a href="contact.html" class="btn text-center " style="background-color: #1F1D1E ;color: #B9AAFB; width: 8em;">إتصل بنا</a></li>
+        </ul>
+        <a href="event.html"><img src="assets/img/syria.jpg" width="75em" style="margin-left: 1em;"></a>
+        <a href="event(en).html"><img src="assets/img/amerika.jpg" width="75em" style="margin-left: 1em;"></a>
+    </div>
+    <nav dir="ltr">
+        <ul class="navbar-nav" style="margin-top: 5rem;">
+            <li class="nav-item ms-4"><a href="event.html#CLTs" class="btn text-center mt-1" style="background-color: #1F1D1E ;color: #B9AAFB;">ثقافية</a></li>
+            <li class="nav-item ms-4"><a href="event.html#SPRTs" class="btn text-center mt-1" style="background-color: #1F1D1E ;color: #B9AAFB;">رياضة</a></li>
+            <li class="nav-item ms-4"><a href="event.html#FAMs" class="btn text-center mt-1" style="background-color: #1F1D1E ;color: #B9AAFB;">عائلة</a></li>
+            <li class="nav-item ms-4"><a href="event.html#ADVs" class="btn text-center mt-1" style="background-color: #1F1D1E ;color: #B9AAFB;">مغامرات</a></li>
+            <li class="nav-item ms-4"><button class="btn text-center mt-1" style="background-color: #1F1D1E ;color: #B9AAFB;">شارك</button></li>
+            <li class="nav-item ms-4"><button class="btn text-center mt-1" style="background-color: #1F1D1E ;color: #B9AAFB;">اضف للتقويم</button></li>
+        </ul>
+    </nav>
+    <section dir="rtl" style="margin-top: 7rem;">
+        <a id="CLTs">
+            <h1 style="text-align: center; width: 78vw; max-width: 78%; margin-bottom: 20px;">الفعاليات الثقافية</h1>
+            <section class="grid" style="display: flex; flex-direction: column; gap: 2em;" aria-label="الفعاليات">
+                <a id="CLTs1">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">ملتقى النحت الدولي في اللاذقية</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            فعالية فنية تجمع نحاتين من دول مختلفة، يعملون في الهواء الطلق لإنتاج منحوتات تُعرض لاحقًا في ساحات المدينة
+                        </p>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/n3.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/n4.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/n1.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+                <a id="CLTs2">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">فعالية المتحف الوطني</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            فعالية «ذاكرة وانتماء» في المتحف الوطني بدمشق هي مبادرة ثقافية شبابية تهدف إلى تعزيز ارتباط الجيل الجديد بالتراث السوري.
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/p5.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/p4.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/p1.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+                <a id="CLTs3">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">معرض دمشق الدولي</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            أقدم معرض تجاري وصناعي في الشرق الأوسط، تأسس عام 1954، ويُقام سنويًا بمشاركة مئات الشركات من داخل سوريا وخارجها
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/o5.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/o4.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/o2.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+                
+            </section>
+        </a>
+        <a id="SPRTs">
+            <h1 style="text-align: center; width: 78vw; max-width: 78%; margin-bottom: 20px;">الأحداث الرياضية</h1>
+            <section class="grid" style="display: flex; flex-direction: column; gap: 2em;" aria-label="الفعاليات">
+                <a id="SPRTs1">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">ماراثون دمشق الدولي</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                        سباق جري يُقام في شوارع العاصمة دمشق بمشاركة عدائين محترفين وهواة من مختلف المحافظات، بهدف نشر ثقافة الرياضة والصحة.
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/s2.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/s1.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/s3.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+                <a id="SPRTs2">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">بطولة الساحل المفتوحة للرياضات الشاطئية</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            عالية رياضية صيفية تُقام على شواطئ اللاذقية وطرطوس، وتشمل مسابقات في الكرة الطائرة الشاطئية، السباحة، وكرة القدم الشاطئية
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/c1.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/c2.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/c3.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+
+            </section>
+        </a>
+
+        <a id="FAMs">
+            <h1 style="text-align: center; width: 78vw; max-width: 78%; margin-bottom: 20px;">الأحداث العائلية</h1>
+            <section class="grid" style="display: flex; flex-direction: column; gap: 2em;" aria-label="الفعاليات">
+                
+
+                <a id="FAMs1">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">مهرجان الطفولة والفرح</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            فعالية مخصصة للأطفال تتضمن عروض مسرحية وغنائية ومسابقات رسم وقراءة، احتفالًا بيوم الطفل العالمي
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/b2.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/b3.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/b4.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+                
+
+                
+            </section>
+        </a>
+        <a id="ADVs">
+            <h1 style="text-align: center; width: 78vw; max-width: 78%; margin-bottom: 20px;">مغامرات</h1>
+            <section class="grid" style="display: flex; flex-direction: column; gap: 2em;" aria-label="الفعاليات">
+                <a id="ADVs1">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">رحلة وادي بردى الاستكشافية</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            مغامرة سير على الأقدام تمتد على طول وادي بردى، مرورًا بالأنهار والينابيع والقرى الجبلية.
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/m1.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/m2jfif.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/m3.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+                <a id="ADVs2">
+
+                    <article class="card" style="width: 78vw; max-width: 78%; justify-content:right; height:20em; margin: 1em; box-sizing: border-box; padding: 1.5em;">
+                        <h1 style="font-size: clamp(1.5em, 3vw, 2em); margin: 0; text-align: center;">رحلة استكشاف الطبيعة السورية</h1>
+
+                        <p style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6; text-align: center;">
+                            فعالية بيئية ميدانية تهدف إلى تعريف المشاركين بجمال الطبيعة السورية وتنوعها الحيوي من خلال جولة استكشافية تتضمن المشي في المسارات الجبلية في قرية السمراء الساحلية وجبال كسب
+                        </p>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em;">
+                            <img src="assets/img/E6.jfif" alt="صورة 1" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/E5.jfif" alt="صورة 2" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                            <img src="assets/img/E4.jfif" alt="صورة 3" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px;" />
+                        </div>
+
+                    </article>
+                </a>
+
+
+            </section>
+        </a>
+    </section>
+
+    <footer>
+        <h1>إتصل بنا:</h1>
+        <p style="font-size:20px; align-content:center;"> E-Mail: city.events@gmail.com <img src="assets\img\at-sign-1083508_1920.png" width="20" height="20" /> </p>
+        <p style="font-size:20px; align-content:center;"> Facebook: City Events <img src="assets\img\social-3434836_1920.png" width="20" height="20" /> </p>
+        <p style="font-size:20px; align-content:center;"> Telegram: @CityEvents <img src="assets\img\telegram-5662082_1920.png" width="20" height="20" /> </p>
+        <p style="font-size:20px; align-content:center;"> Whatsapp: 0966621277 <img src="assets\img\whatsapp-873316_1920.png" width="20" height="20" /> </p>
+    </footer>
+
+    <script src="assets/js/js-bootstrap/bootstrap.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

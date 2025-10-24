@@ -1,0 +1,287 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City events</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/css-bootstrap/bootstrap.css">
+</head>
+<body>
+    <div class="navbar custom-navbar navbar navbar-expand-lg navbar-light fixed-top  mx-auto" style="background-color: #171717;">
+        <img src="assets/img/WhatsApp Image 2025-09-16 at 11.15.21 AM (Copy).jpeg" width="75em" class="" style="margin-left: 2em; margin-top: 0;">
+        <a class="btn text-center ms-4 mt-1" style="background-color: #1F1D1E; color: #B9AAFB;" href="#">City events</a>
+        <button class="navbar-toggler me-5 mx-auto" data-bs-toggle="collapse" data-bs-target="#x" style="background-color: #B9AAFB;">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class=" navbar-nav collapse navbar-collapse ms-lg-5" id="x">
+            <li class="nav-item ms-4"><a href="index.html" class="btn text-center  " style="background-color: #1F1D1E ;color: #B9AAFB; width: 12em;">الصفحة الرئيسية</a></li>
+            <li class="nav-item ms-4"><a href="events.html" class="btn text-center" style="background-color: #1F1D1E ;color: #B9AAFB; width: 8em;">الفعاليات</a></li>
+            <li class="nav-item ms-4"><a href="event.html" class="btn text-center " style="background-color: #1F1D1E ;color: #B9AAFB; width: 12em;">تفاصيل الفعالية</a></li>
+            <li class="nav-item ms-4"><a href="about.html" class="btn text-center " style="background-color: #1F1D1E ;color: #B9AAFB; width: 8em;">الدليل</a></li>
+            <li class="nav-item ms-4"><a href="contact.html" class="btn text-center " style="background-color: #1F1D1E ;color: #B9AAFB; width: 8em;">إتصل بنا</a></li>
+        </ul>
+        <a href="events.html"><img src="assets/img/syria.jpg" width="75em" style="margin-left: 1em;"></a>
+        <a href="events(en).html"><img src="assets/img/amerika.jpg" width="75em" style="margin-left: 1em;"></a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 1em; margin-top: 6rem;">
+        <input type="text" id="searchInput" placeholder="ابحث عن فعالية..." style="flex: 1; padding: 0.5em;">
+        <input type="date" id="dateFilter" style="padding: 0.5em;">
+
+        <select id="placeFilter" style="padding: 0.5em;">
+            <option value="">كل الأماكن</option>
+            <option value="town park">حديقة المدينة</option>
+            <option value="national museum">المتحف الوطني</option>
+            <option value="fairground city">مدينة المعارض</option>
+            <option value="cultural center">المركز الثقافي</option>
+            <option value="tishreen park">حديقة تشرين</option>
+            <option value="blue beach resort">منتجع الشاطئ الأزرق</option>
+            <option value="wadi barada">وادي بردى</option>
+            <option value="kassab">كسب</option>
+        </select>
+
+        <select id="typeFilter" style="padding: 0.5em;">
+            <option value="">جميع الانواع</option>
+            <option value="Cultural">الثقافية</option>
+            <option value="Sports">الرياضية</option>
+            <option value="Family">العائلية(غير متوفر حاليا)</option>
+            <option value="Adventures">المغامرات</option>
+        </select>
+
+        <select id="ageFilter" style="padding: 0.5em;">
+            <option value="">كل الفئات العمرية</option>
+            <option value="kids">أطفال</option>
+            <option value="youth">شباب</option>
+            <option value="adults">بالغين</option>
+            <option value="family">عائلة</option>
+        </select>
+
+    </div>
+
+
+    <div class="container">
+        <h1 style="text-align:center; margin-bottom:20px;"> الفعاليات الثقافية </h1>
+
+        <section class="grid" aria-label="Cultral Events" id="CLT">
+            <a href="event.html#CLTs1" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Cultural" data-date="2025-11-25" data-place="town park" data-age="adults" data-title="Cultral Events">
+                    <img src="assets/img/n2.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">ملتقى النحت الدولي في اللاذقية</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">25 نوفمبر 2025</span>
+                            <span class="badge1" aria-label="المكان">حديقة المدينة</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            فعالية فنية تجمع نحاتين من دول مختلفة، يعملون في الهواء الطلق لإنتاج منحوتات تُعرض لاحقًا في ساحات المدينة
+                        </p>
+                    </div>
+                </article>
+            </a>
+
+            <a href="event.html#CLTs2" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Cultural" data-date="2025-12-08" data-place="national museum" data-age="youth" data-title="Cultral Events">
+                    <img src="assets/img/p2.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">فعالية المتحف الوطني</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">8 ديسمبر 2025</span>
+                            <span class="badge1" aria-label="المكان">المتحف الوطني</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            فعالية «ذاكرة وانتماء» في المتحف الوطني بدمشق هي مبادرة ثقافية شبابية تهدف إلى تعزيز ارتباط الجيل الجديد بالتراث السوري.
+                        </p>
+                    </div>
+                </article>
+            </a>
+
+            <a href="event.html#CLTs3" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Cultural" data-date="2025-09-05" data-place="fairground city" data-age="family" data-title="Cultral Events">
+                    <img src="assets/img/o1.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">معرض دمشق الدولي</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">5 سبتمبر 2025</span>
+                            <span class="badge1" aria-label="المكان">مدينة المعارض</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            أقدم معرض تجاري وصناعي في الشرق الأوسط، تأسس عام 1954، ويُقام سنويًا بمشاركة مئات الشركات من داخل سوريا وخارجها
+                        </p>
+                    </div>
+                </article>
+            </a>
+
+            <a href="event.html#eventid" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Cultural" data-date="2025-11-15" data-place="cultural center" data-age="kids" data-title="Cultral Events">
+                    <img src="assets/img/b1.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">مهرجان الطفولة والفرح</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">15 نوفمبر 2025</span>
+                            <span class="badge1" aria-label="المكان">المركز الثقافي</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            فعالية مخصصة للأطفال تتضمن عروض مسرحية وغنائية ومسابقات رسم وقراءة، احتفالًا بيوم الطفل العالمي
+                        </p>
+                    </div>
+                </article>
+            </a>
+            
+        </section>
+    </div>
+    <div class="container">
+        <h1 style="text-align:center; margin-bottom:20px;"> الأحداث الرياضية </h1>
+
+        <section class="grid" aria-label="Sports Events" id="SPRT">
+            <a href="event.html#SPRTs1" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Sports" data-date="2025-11-09" data-place="tishreen park" data-age="youth" data-title="Sports Events">
+                    <img src="assets/img/s2.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">ماراثون دمشق الدولي</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">9 نوفمبر 2025</span>
+                            <span class="badge1" aria-label="المكان">حديقة تشرين</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            سباق جري يُقام في شوارع العاصمة دمشق بمشاركة عدائين محترفين وهواة من مختلف المحافظات، بهدف نشر ثقافة الرياضة والصحة.
+                        </p>
+                    </div>
+                </article>
+            </a>
+
+            <a href="event.html#SPRTs2" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Sports" data-date="2026-06-25" data-place="blue beach resort" data-age="youth" data-title="Sports Events">
+                    <img src="assets/img/c1.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">بطولة الساحل المفتوحة للرياضات الشاطئية</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">25 يونيو 2026</span>
+                            <span class="badge1" aria-label="المكان">منتجع الشاطئ الأزرق</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            فعالية رياضية صيفية تُقام على شواطئ اللاذقية، وتشمل مسابقات في الكرة الطائرة الشاطئية، السباحة، وكرة القدم الشاطئية
+                        </p>
+                    </div>
+                </article>
+            </a>
+        </section>
+    </div>
+    
+    <div class="container">
+        <h1 style="text-align:center; margin-bottom:20px;"> مغامرات </h1>
+
+        <section class="grid" aria-label="Adventures" id="ADV">
+            <a href="event.html#ADVs1" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Adventures" data-date="2026-07-30" data-place="wadi barada" data-age="youth" data-title="Adventures">
+                    <img src="assets/img/m2jfif.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">رحلة وادي بردى الاستكشافية</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">30 يوليو 2026</span>
+                            <span class="badge1" aria-label="المكان">وادي بردى</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            مغامرة سير على الأقدام تمتد على طول وادي بردى، مرورًا بالأنهار والينابيع والقرى الجبلية.
+                        </p>
+                    </div>
+                </article>
+            </a>
+
+            <a href="event.html#ADVs2" style="text-decoration: none; color: inherit;">
+                <article class="card" data-type="Adventures" data-date="2026-03-31" data-place="kassab" data-age="adults" data-title="Adventures">
+                    <img src="assets/img/E3.jfif" alt="صورة" class="card__image" style="width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover;" />
+
+                    <div class="card__body" style="padding: 1.5em; display: flex; flex-direction: column; gap: 1em;">
+                        <h2 class="card__title" style="font-size: clamp(1.2em, 2vw, 1.8em); margin: 0;">رحلة استكشاف الطبيعة السورية</h2>
+
+                        <div class="card__meta" style="font-size: clamp(0.9em, 1.5vw, 1em); display: flex; flex-wrap: wrap; gap: 0.5em;">
+                            <span class="badge1" aria-label="الوقت">31 مارس 2026</span>
+                            <span class="badge1" aria-label="المكان">كسب</span>
+                        </div>
+
+                        <p class="card__desc" style="font-size: clamp(1em, 1.5vw, 1.2em); line-height: 1.6;">
+                            فعالية بيئية ميدانية تهدف إلى تعريف المشاركين بجمال الطبيعة السورية وتنوعها الحيوي من خلال جولة استكشافية تتضمن المشي في المسارات الجبلية في قرية السمراء الساحلية وجبال كسب
+                        </p>
+                    </div>
+                </article>
+            </a>
+
+            
+
+
+        </section>
+    </div>
+    <footer>
+        <h1>إتصل بنا:</h1>
+        <p style="font-size:20px; align-content:center;"> E-Mail: city.events@gmail.com <img src="assets\img\at-sign-1083508_1920.png" width="20" height="20" /> </p>
+        <p style="font-size:20px; align-content:center;"> Facebook: City Events <img src="assets\img\social-3434836_1920.png" width="20" height="20" /> </p>
+        <p style="font-size:20px; align-content:center;"> Telegram: @CityEvents <img src="assets\img\telegram-5662082_1920.png" width="20" height="20" /> </p>
+        <p style="font-size:20px; align-content:center;"> Whatsapp: 0966621277 <img src="assets\img\whatsapp-873316_1920.png" width="20" height="20" /> </p>
+    </footer>
+    <script src="assets/js/js-bootstrap/bootstrap.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const dateFilter = document.getElementById('dateFilter');
+        const placeFilter = document.getElementById('placeFilter');
+        const typeFilter = document.getElementById('typeFilter');
+        const ageFilter = document.getElementById('ageFilter');
+        const cards = document.querySelectorAll('.card');
+
+        function filterCards() {
+            const searchText = searchInput.value.toLowerCase();
+            const selectedDate = dateFilter.value;
+            const selectedPlace = placeFilter.value;
+            const selectedType = typeFilter.value;
+            const selectedAge = ageFilter.value;
+
+            cards.forEach(card => {
+                const title = card.dataset.title?.toLowerCase() || '';
+                const date = card.dataset.date || '';
+                const place = card.dataset.place || '';
+                const type = card.dataset.type || '';
+                const age = card.dataset.age || '';
+
+                const matchesSearch = title.includes(searchText);
+                const matchesDate = selectedDate ? date === selectedDate : true;
+                const matchesPlace = selectedPlace ? place === selectedPlace : true;
+                const matchesType = selectedType ? type === selectedType : true;
+                const matchesAge = selectedAge ? age === selectedAge : true;
+
+                const showCard = matchesSearch && matchesDate && matchesPlace && matchesType && matchesAge;
+                card.style.display = showCard ? 'block' : 'none';
+            });
+        }
+
+        searchInput.addEventListener('input', filterCards);
+        dateFilter.addEventListener('change', filterCards);
+        placeFilter.addEventListener('change', filterCards);
+        typeFilter.addEventListener('change', filterCards);
+        ageFilter.addEventListener('change', filterCards);
+    </script>
+
+
+
+</body>
+</html>
